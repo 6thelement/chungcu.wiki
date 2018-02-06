@@ -2,7 +2,7 @@
 
 ![Dự án 6th element](https://6thelements.vn/wp-content/uploads/2018/02/khu-vuc-6th-element-2-1400x787.jpg)
 
-Đầu tư vào 6th Element Hồ Tây ở thời điểm này là quyết định thức thời. Bạn có thể sở hữu lợi nhuận khủng và nhanh chóng hồi vốn sau 12 năm.
+Đầu tư vào [6th Element](https://6thelements.vn) Hồ Tây ở thời điểm này là quyết định thức thời. Bạn có thể sở hữu lợi nhuận khủng và nhanh chóng hồi vốn sau 12 năm.
 
 Hãy cùng đọc ngay những thông tin trong bài viết này để biết thêm lý do nên chọn 6th Element.
 
@@ -69,10 +69,10 @@ Chưa hết đâu, mời bạn cùng đến với phần tiếp theo để tìm 
 Hỗ trợ vay vốn lên tới 70% giá trị căn hộ, miễn lãi suất cho đến khi nhận nhà
 Bản thân là một người kinh doanh, chắc rằng bạn hiểu giá trị của đồng tiền. Mỗi phút giây nếu biết cách sử dụng, tiền sẽ đẻ ra tiền và giúp bạn ngày càng giàu có.
 
-Thế nhưng chủ đầu tư chung cư 6th Element cùng hệ thống ngân hàng đối tác sẵn sàng cho bạn “mượn” tới 70% giá trị căn hộ.
+Thế nhưng chủ đầu tư [Chung cư 6Th Element](https://www.facebook.com/chungcu6thelementduantayhotay/) cùng hệ thống ngân hàng đối tác sẵn sàng cho bạn “mượn” tới 70% giá trị căn hộ.
 Ngạc nhiên hơn nữa, họ không lấy bất cứ đồng lãi nào cho đến khi nhận nhà. Phân tích sâu xa có thể thấy, đây chính là cơ hội lớn để bạn làm giàu bằng tiền của “thiên hạ”.
 
-Hãy thử suy nghĩ mà xem, ngay cả khi bạn mua căn hộ tại dự án 6th Element. Sau đó bán sang tay ở lần chào hàng tiếp theo cũng có thể nhận lãi lớn.
+Hãy thử suy nghĩ mà xem, ngay cả khi bạn mua căn hộ tại [Dự án 6th Element](https://plus.google.com/u/3/100976999364509248463). Sau đó bán sang tay ở lần chào hàng tiếp theo cũng có thể nhận lãi lớn.
 
 Hơn thế nữa, ngân hàng BIDV cho phép khách hàng mua căn hộ tại đây nhận mức lãi suất ưu đãi chỉ 3.5% năm.
 Trong khi đó, chính sách dành cho đối tượng vay dài hạn bên ngoài khá khắt khe. Lãi suất mỗi năm đều tăng đáng kể.
